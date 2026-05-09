@@ -1,0 +1,12 @@
+---
+args:
+  # Required for clusters using self-signed kubelet certificates (kubeadm, kind, minikube)
+  - --kubelet-insecure-tls
+
+resources:
+  requests:
+    cpu: 100m
+    memory: 200Mi
+  limits:
+    cpu: 200m
+    memory: 256Mi
